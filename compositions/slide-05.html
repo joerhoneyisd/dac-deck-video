@@ -18,7 +18,7 @@
         <div class="body">
           <div class="gantt">
             <div></div>
-            <div class="weekhead">
+            <div class="weekhead" data-cue="overlap">
               <div class="label" data-a="up">Week 1</div>
               <div class="label" data-a="up">Week 2</div>
               <div class="label" data-a="up">Week 3</div>
@@ -28,52 +28,52 @@
               <div class="label" data-a="up">Week 7</div>
             </div>
 
-            <div class="row-label" style="--c: var(--pm)">
+            <div class="row-label" style="--c: var(--pm)" data-cue="overlap">
               <h4 data-a="up">Project management</h4>
             </div>
-            <div class="track" style="--c: var(--pm)">
+            <div class="track" style="--c: var(--pm)" data-cue="overlap">
               <div class="b" style="grid-column: 1/8" data-a="grow">
                 Throughout
               </div>
             </div>
 
-            <div class="row-label" style="--c: var(--cs)">
+            <div class="row-label" style="--c: var(--cs)" data-cue="assessment">
               <h4 data-a="up">Current state assessment</h4>
             </div>
-            <div class="track" style="--c: var(--cs)">
+            <div class="track" style="--c: var(--cs)" data-cue="assessment">
               <div class="b" style="grid-column: 1/4" data-a="grow">
                 3 weeks
               </div>
             </div>
 
-            <div class="row-label" style="--c: var(--inv)">
+            <div class="row-label" style="--c: var(--inv)" data-cue="inventory">
               <h4 data-a="up">Content inventory</h4>
             </div>
-            <div class="track" style="--c: var(--inv)">
+            <div class="track" style="--c: var(--inv)" data-cue="inventory">
               <div class="b" style="grid-column: 2/4" data-a="grow">
                 2 weeks
               </div>
             </div>
 
-            <div class="row-label" style="--c: var(--stk)">
+            <div class="row-label" style="--c: var(--stk)" data-cue="stakeholder">
               <h4 data-a="up">Stakeholder discovery</h4>
             </div>
-            <div class="track" style="--c: var(--stk)">
+            <div class="track" style="--c: var(--stk)" data-cue="stakeholder">
               <div class="b" style="grid-column: 1/5" data-a="grow">
                 4 weeks
               </div>
             </div>
 
-            <div class="row-label" style="--c: var(--ana)">
+            <div class="row-label" style="--c: var(--ana)" data-cue="analyze">
               <h4 data-a="up">Analysis and documentation</h4>
             </div>
-            <div class="track" style="--c: var(--ana)">
+            <div class="track" style="--c: var(--ana)" data-cue="analyze">
               <div class="b" style="grid-column: 4/8" data-a="grow">
                 4 weeks
               </div>
             </div>
 
-            <div class="miles-label">
+            <div class="miles-label" data-cue="kickoff">
               <span
                 class="label"
                 data-a="up"
@@ -81,7 +81,7 @@
                 >Milestones</span
               >
             </div>
-            <div class="miles">
+            <div class="miles" data-cue="kickoff">
               <div class="mile l" style="left: 0">
                 <div
                   class="stem"
@@ -120,7 +120,7 @@
               </div>
             </div>
           </div>
-          <p class="footnote" data-a="up" style="margin-top: 28px">
+          <p class="footnote" data-a="up" style="margin-top: 28px" data-cue="durations">
             Durations are estimates. Calendar dates are set together at
             kickoff.
           </p>
