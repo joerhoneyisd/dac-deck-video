@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- What the deck holds still on the stage while slides move past:
+       the footer with its rolling page number, the week tracker on slides
+       6-8 and the progress bar along the top. Timed from the slide scenes'
+       start times in index.html. -->
+  <div id="root" data-composition-id="chrome" data-width="1920" data-height="1080">
+    <div id="chrome-progress" class="progress"></div>
+    <div class="stage">
+      <footer id="chrome-foot" class="hold-foot">
+        <span>Website redesign discovery · Arts &amp; Culture</span
+        ><span class="pg"><span class="pgn" data-layout-allow-overflow><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span></span><span>/ 12</span></span>
+      </footer>
+      <div class="hold-weeks" data-layout-allow-overflow>
+        <div id="chrome-weeks" class="weeks">
+          <span class="label">Week</span><span class="w">1</span><span class="w">2</span><span class="w">3</span><span class="w">4</span><span class="w">5</span><span class="w">6</span><span class="w">7</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const E = DAC.EASE;
+      const root = document.querySelector('[data-composition-id="chrome"] .stage').parentElement;
+      // when slide n starts to slide in (fallbacks: previewing this file on its own)
+      const FALLBACK = [0.000, 32.033, 49.750, 75.304, 90.697, 111.288, 136.999, 158.557, 174.524, 192.476, 217.143, 242.775];
+      const T = (n) => DAC.clipStart("slide-" + String(n).padStart(2, "0"), FALLBACK[n - 1]);
+      const later = { immediateRender: false };
+
+      // progress bar: one step per slide
+      const bar = root.querySelector(".progress");
+      tl.fromTo(bar, { scaleX: 0 }, { scaleX: 1 / 12, duration: 0.64, ease: E }, 0);
+      for (let n = 2; n <= 12; n++) {
+        tl.fromTo(bar, { scaleX: (n - 1) / 12 },
+          { scaleX: n / 12, duration: 0.64, ease: E, ...later }, T(n));
+      }
+
+      // footer: the cover has none, so it slides up once slide 2 has landed,
+      // and takes the dark slide's colours as slide 12 arrives
+      const foot = root.querySelector(".hold-foot");
+      tl.fromTo(foot, { yPercent: 100 }, { yPercent: 0, duration: 0.52, ease: E }, T(2) + 0.42);
+      tl.fromTo(foot, { color: "#9AA2AE", borderTopColor: "#DFE3E9" },
+        { color: "#6E7684", borderTopColor: "#2A2F39", duration: 0.64, ease: "none", ...later }, T(12));
+
+      // page number rolls up as each slide arrives
+      const pages = root.querySelectorAll(".pgn span");
+      tl.set(pages, { yPercent: 100 }, 0);
+      tl.set(pages[1], { yPercent: 0 }, 0);
+      for (let n = 3; n <= 12; n++) {
+        tl.fromTo(pages[n - 2], { yPercent: 0 }, { yPercent: -100, duration: 0.42, ease: E, ...later }, T(n));
+        tl.fromTo(pages[n - 1], { yPercent: 100 }, { yPercent: 0, duration: 0.42, ease: E, ...later }, T(n));
+      }
+
+      // week tracker on slides 6-8: the highlight follows the workstream,
+      // its colour shifting chip by chip
+      const weeks = root.querySelector(".hold-weeks .weeks");
+      const chips = [...root.querySelectorAll(".hold-weeks .w")];
+      const OFF = { backgroundColor: "#E5E8ED", color: "#9AA2AE" };
+      const on = (c) => ({ backgroundColor: c, color: "#FFFFFF" });
+      const STATES = { 6: [1, 3, "#1D72C0"], 7: [1, 4, "#C8406A"], 8: [4, 7, "#7656D6"] };
+      const state = (n, i) => {
+        const [from, to, c] = STATES[n];
+        return i + 1 >= from && i + 1 <= to ? on(c) : OFF;
+      };
+      chips.forEach((c, i) => tl.set(c, state(6, i), 0));
+      [7, 8].forEach((n) => chips.forEach((c, i) => {
+        tl.fromTo(c, state(n - 1, i), { ...state(n, i), duration: 0.36, ease: E, ...later }, T(n) + i * 0.06);
+      }));
+      tl.fromTo(weeks, { yPercent: 100, y: 20 }, { yPercent: 0, y: 0, duration: 0.52, ease: E }, T(6) + 0.42);
+      tl.fromTo(weeks, { yPercent: 0, y: 0 }, { yPercent: 100, y: 20, duration: 0.52, ease: E, ...later }, T(9));
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["chrome"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>
