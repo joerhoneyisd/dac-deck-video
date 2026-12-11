@@ -145,7 +145,7 @@ aside.notes { display: none; }
 .m { overflow: hidden; padding: 4px 0 14px; margin: -4px 0 -14px; }
 .body > .m, .cover .left > .m { flex-shrink: 0; }
 /* transforms skip inline boxes, so masked spans become inline-block */
-:where(.m > span[data-a]) { display: inline-block; } /* zero specificity: layout rules still win */
+:where(.m > span[data-a], .m > b[data-a]) { display: inline-block; } /* zero specificity: layout rules still win */
 [data-a="grow"] { transform-origin: left center; }
 [data-a="growy"] { transform-origin: center bottom; }
 /* dividing lines draw along their length: deck-kit.js turns borders into these */
