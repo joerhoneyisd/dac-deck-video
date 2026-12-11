@@ -160,6 +160,23 @@
      An element inside data-cue="phrase" builds when the narrator says it
      (times in cues.js, from tools/retime.py), 90 ms after the one before it
      in the same cue. A cue that isn't in cues.js builds with the slide. */
+  var SPAN = 0.4; // share of a slotted window each member takes
+  // A slotted group's window opens where its first member falls in the
+  // slide's normal build order.
+  function window_(slide, key, at, cues) {
+    var order = 0, from = null, n = 0;
+    slide.querySelectorAll("[data-a]").forEach(function (el) {
+      var host = el.closest("[data-cue]");
+      var cued = host && cues[host.dataset.cue] !== undefined;
+      if (el.dataset.until === key && el.dataset.slot !== undefined) {
+        if (from === null) from = at + 0.2 + order * 0.09;
+        n++;
+      }
+      if (!cued && el.dataset.d === undefined) order++;
+    });
+    return { from: from, n: n };
+  }
+
   function build(tl, slide, at, id) {
     var cues = (window.DAC_CUES || {})[id] || {};
     var order = 0, inCue = {};
@@ -174,9 +191,20 @@
       } else d = at + 0.2 + order++ * 0.09;
       var a = el.dataset.a;
       var go = { duration: BUILD, ease: el.dataset.ease || EASE };
-      // data-until="phrase": a slow build that lands as that phrase is said
+      // data-until="phrase": a slow build that lands as that phrase is said.
+      // With data-slot, the group sharing that phrase overlaps instead: each
+      // takes SPAN of the window from its own start to the phrase, starting
+      // in slot order, so the last slot ends exactly on the phrase.
       var until = el.dataset.until && cues[el.dataset.until];
-      if (until !== undefined && until !== null) go.duration = Math.max(BUILD, until - d);
+      if (until !== undefined && until !== null) {
+        if (el.dataset.slot !== undefined) {
+          var w = window_(slide, el.dataset.until, at, cues);
+          var len = (until - w.from) * SPAN;
+          var step = w.n > 1 ? (until - w.from - len) / (w.n - 1) : 0;
+          d = w.from + Number(el.dataset.slot) * step;
+          go.duration = len;
+        } else go.duration = Math.max(BUILD, until - d);
+      }
       if (a === "up") {
         tl.fromTo(el, { yPercent: 100, y: 20 }, Object.assign({ yPercent: 0, y: 0 }, go), d);
       } else if (a === "left") {
