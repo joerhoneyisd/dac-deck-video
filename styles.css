@@ -149,7 +149,7 @@ aside.notes { display: none; }
 [data-a="grow"] { transform-origin: left center; }
 [data-a="growy"] { transform-origin: center bottom; }
 /* dividing lines draw along their length: deck-kit.js turns borders into these */
-.rl { position: absolute; pointer-events: none; background: var(--rule); }
+.rl { display: block; position: absolute; pointer-events: none; background: var(--rule); }
 .rl-t { left: 0; right: 0; top: -1px; height: 1px; transform-origin: left center; }
 .rl-r { top: 0; bottom: 0; right: -1px; width: 1px; transform-origin: center top; }
 /* icons draw part by part */

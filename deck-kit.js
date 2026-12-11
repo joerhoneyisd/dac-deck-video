@@ -148,7 +148,8 @@
       if (top) el.style.borderTopColor = "transparent";
       else el.style.borderRightColor = "transparent";
       el.dataset.a = "rule";
-      var line = document.createElement("span");
+      // its own tag, so no deck selector (like ".it span::before") styles it
+      var line = document.createElement("dac-rule");
       line.className = "rl " + (top ? "rl-t" : "rl-r");
       el.appendChild(line);
     });
