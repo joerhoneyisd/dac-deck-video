@@ -173,7 +173,10 @@
         d = cues[key] + (inCue[key] - 1) * 0.09;
       } else d = at + 0.2 + order++ * 0.09;
       var a = el.dataset.a;
-      var go = { duration: BUILD, ease: EASE };
+      var go = { duration: BUILD, ease: el.dataset.ease || EASE };
+      // data-until="phrase": a slow build that lands as that phrase is said
+      var until = el.dataset.until && cues[el.dataset.until];
+      if (until !== undefined && until !== null) go.duration = Math.max(BUILD, until - d);
       if (a === "up") {
         tl.fromTo(el, { yPercent: 100, y: 20 }, Object.assign({ yPercent: 0, y: 0 }, go), d);
       } else if (a === "left") {

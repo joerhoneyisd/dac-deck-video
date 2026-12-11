@@ -11,7 +11,8 @@ everything inside it) builds as the narrator says that phrase: the phrase is
 looked up in the clip's word-level transcript (assets/Narration/*.transcript.json)
 and its time is written to cues.js. "phrase +0.5" shifts it by half a second;
 "phrase@2" uses the phrase's second occurrence. Elements with no cue build as
-the slide lands, as in the deck.
+the slide lands, as in the deck. data-until="phrase" stretches a build so it
+ends as that phrase is said (with data-ease="none" for a steady pace).
 
 Re-run after replacing any clip in assets/Narration:  python3 tools/retime.py
 (transcribe a new clip first, see README). Needs ffprobe.
@@ -142,7 +143,7 @@ for i in range(N):
     sid = f"slide-{n:02d}"
     tpath = os.path.join(ROOT, f"assets/Narration/11L_DAC_Deck_{n}.transcript.json")
     html = open(os.path.join(ROOT, f"compositions/{sid}.html")).read()
-    keys = list(dict.fromkeys(re.findall(r'data-cue="([^"]+)"', html)))
+    keys = list(dict.fromkeys(re.findall(r'data-(?:cue|until)="([^"]+)"', html)))
     if not keys:
         continue
     if not os.path.exists(tpath):
