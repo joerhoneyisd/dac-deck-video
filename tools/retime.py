@@ -6,12 +6,20 @@ Each slide lasts as long as its narration, plus a short lead-in and pause:
   - its narration starts at T + LEAD (once the slide has landed)
   - the next slide starts sliding in GAP seconds after the narration ends
   - a slide's scene stays on for SLIDE seconds more, while it slides out
+Builds follow the narration too. An element with data-cue="phrase" (and
+everything inside it) builds as the narrator says that phrase: the phrase is
+looked up in the clip's word-level transcript (assets/Narration/*.transcript.json)
+and its time is written to cues.js. "phrase +0.5" shifts it by half a second;
+"phrase@2" uses the phrase's second occurrence. Elements with no cue build as
+the slide lands, as in the deck.
+
 Re-run after replacing any clip in assets/Narration:  python3 tools/retime.py
-Needs ffprobe.
+(transcribe a new clip first, see README). Needs ffprobe.
 """
 import json, os, re, subprocess
 
 LEAD, GAP, SLIDE, TAIL = 0.8, 0.8, 0.64, 3.0
+PRE = 0.15  # a cued build starts this long before its word, so it lands as it's said
 N = 12
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -77,6 +85,8 @@ html = f'''<!doctype html>
     <link rel="stylesheet" href="styles.css" />
     <!-- The deck's builds as GSAP moves, shared by every slide -->
     <script src="deck-kit.js"></script>
+    <!-- When each cued build starts: written by tools/retime.py from the transcripts -->
+    <script src="cues.js"></script>
   </head>
   <body>
     <!-- Laid out by tools/retime.py from the narration clips' lengths. -->
@@ -120,6 +130,43 @@ html = f'''<!doctype html>
 </html>
 '''
 open(os.path.join(ROOT, "index.html"), "w").write(html)
+
+# ---------- cues: phrase -> seconds from the scene's start ----------
+def norm(w):
+    return re.sub(r"[^a-z0-9']", "", w.lower())
+
+
+cues, problems = {}, []
+for i in range(N):
+    n = i + 1
+    sid = f"slide-{n:02d}"
+    tpath = os.path.join(ROOT, f"assets/Narration/11L_DAC_Deck_{n}.transcript.json")
+    html = open(os.path.join(ROOT, f"compositions/{sid}.html")).read()
+    keys = list(dict.fromkeys(re.findall(r'data-cue="([^"]+)"', html)))
+    if not keys:
+        continue
+    if not os.path.exists(tpath):
+        problems.append(f"{sid}: no transcript, its cued builds fall back to the slide's arrival")
+        continue
+    words = json.load(open(tpath))
+    toks = [norm(w["text"]) for w in words]
+    cues[sid] = {}
+    for key in keys:
+        m = re.fullmatch(r"\s*(.+?)(?:@(\d+))?\s*(?:([+-]\s*[\d.]+))?\s*", key)
+        phrase, nth, shift = m.group(1), int(m.group(2) or 1), float((m.group(3) or "0").replace(" ", ""))
+        want = [norm(w) for w in phrase.split()]
+        hits = [j for j in range(len(toks) - len(want) + 1) if toks[j:j + len(want)] == want]
+        if len(hits) < nth:
+            problems.append(f'{sid}: "{key}" is not in the narration')
+            continue
+        cues[sid][key] = round(max(0.0, LEAD + words[hits[nth - 1]]["start"] + shift - PRE), 3)
+
+with open(os.path.join(ROOT, "cues.js"), "w") as f:
+    f.write("/* Written by tools/retime.py: for each slide, when each data-cue's builds\n"
+            "   start, in seconds from the slide's start. Do not edit by hand. */\n")
+    f.write("window.DAC_CUES = " + json.dumps(cues, indent=2) + ";\n")
+for p in problems:
+    print("WARNING", p)
 
 # fallbacks, used only when a scene is previewed on its own
 times = {"starts": [round(x, 3) for x in starts], "end": round(end, 3)}

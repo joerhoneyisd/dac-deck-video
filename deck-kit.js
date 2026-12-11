@@ -156,10 +156,22 @@
   }
 
   /* ---------- the builds, in document order ---------- */
-  function build(tl, slide, at) {
-    var order = 0;
+  /* Elements with no cue build as the slide lands, 90 ms apart, as in the deck.
+     An element inside data-cue="phrase" builds when the narrator says it
+     (times in cues.js, from tools/retime.py), 90 ms after the one before it
+     in the same cue. A cue that isn't in cues.js builds with the slide. */
+  function build(tl, slide, at, id) {
+    var cues = (window.DAC_CUES || {})[id] || {};
+    var order = 0, inCue = {};
     slide.querySelectorAll("[data-a]").forEach(function (el) {
-      var d = at + (el.dataset.d !== undefined ? Number(el.dataset.d) / 1000 : 0.2 + order++ * 0.09);
+      var host = el.closest("[data-cue]");
+      var key = host && host.dataset.cue;
+      var d;
+      if (el.dataset.d !== undefined) d = at + Number(el.dataset.d) / 1000;
+      else if (key && cues[key] !== undefined) {
+        inCue[key] = (inCue[key] || 0) + 1;
+        d = cues[key] + (inCue[key] - 1) * 0.09;
+      } else d = at + 0.2 + order++ * 0.09;
       var a = el.dataset.a;
       var go = { duration: BUILD, ease: EASE };
       if (a === "up") {
@@ -210,7 +222,7 @@
     } else {
       tl.set(slide, { xPercent: 0 }, 0);
     }
-    build(tl, slide, enter ? ARRIVE : 0.3);
+    build(tl, slide, enter ? ARRIVE : 0.3, id);
     if (opts.exit !== false) {
       var out = clipLength(id, opts.fallback) - SLIDE;
       tl.fromTo(slide, { xPercent: 0 },
