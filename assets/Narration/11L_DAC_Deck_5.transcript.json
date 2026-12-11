@@ -1,0 +1,272 @@
+[
+  {
+    "id": "w0",
+    "text": "Here's",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "how",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "id": "w2",
+    "text": "the",
+    "start": 0.48,
+    "end": 0.64
+  },
+  {
+    "id": "w3",
+    "text": "seven",
+    "start": 0.64,
+    "end": 0.96
+  },
+  {
+    "id": "w4",
+    "text": "weeks",
+    "start": 0.96,
+    "end": 1.36
+  },
+  {
+    "id": "w5",
+    "text": "overlap.",
+    "start": 1.36,
+    "end": 2.32
+  },
+  {
+    "id": "w6",
+    "text": "We",
+    "start": 2.32,
+    "end": 2.56
+  },
+  {
+    "id": "w7",
+    "text": "look",
+    "start": 2.56,
+    "end": 2.88
+  },
+  {
+    "id": "w8",
+    "text": "and",
+    "start": 2.88,
+    "end": 3.12
+  },
+  {
+    "id": "w9",
+    "text": "listen",
+    "start": 3.12,
+    "end": 3.52
+  },
+  {
+    "id": "w10",
+    "text": "in",
+    "start": 3.52,
+    "end": 3.68
+  },
+  {
+    "id": "w11",
+    "text": "the",
+    "start": 3.68,
+    "end": 3.92
+  },
+  {
+    "id": "w12",
+    "text": "first",
+    "start": 3.92,
+    "end": 4.16
+  },
+  {
+    "id": "w13",
+    "text": "half,",
+    "start": 4.16,
+    "end": 4.88
+  },
+  {
+    "id": "w14",
+    "text": "assessment,",
+    "start": 4.88,
+    "end": 5.76
+  },
+  {
+    "id": "w15",
+    "text": "inventory,",
+    "start": 5.76,
+    "end": 6.48
+  },
+  {
+    "id": "w16",
+    "text": "and",
+    "start": 6.48,
+    "end": 6.64
+  },
+  {
+    "id": "w17",
+    "text": "stakeholder",
+    "start": 6.64,
+    "end": 7.36
+  },
+  {
+    "id": "w18",
+    "text": "sessions.",
+    "start": 7.36,
+    "end": 8.24
+  },
+  {
+    "id": "w19",
+    "text": "Then",
+    "start": 8.24,
+    "end": 8.64
+  },
+  {
+    "id": "w20",
+    "text": "we",
+    "start": 8.64,
+    "end": 8.88
+  },
+  {
+    "id": "w21",
+    "text": "analyze",
+    "start": 8.88,
+    "end": 9.44
+  },
+  {
+    "id": "w22",
+    "text": "and",
+    "start": 9.44,
+    "end": 9.68
+  },
+  {
+    "id": "w23",
+    "text": "document",
+    "start": 9.68,
+    "end": 10.24
+  },
+  {
+    "id": "w24",
+    "text": "in",
+    "start": 10.32,
+    "end": 10.48
+  },
+  {
+    "id": "w25",
+    "text": "the",
+    "start": 10.48,
+    "end": 10.56
+  },
+  {
+    "id": "w26",
+    "text": "second",
+    "start": 10.56,
+    "end": 10.88
+  },
+  {
+    "id": "w27",
+    "text": "half.",
+    "start": 10.88,
+    "end": 11.52
+  },
+  {
+    "id": "w28",
+    "text": "We",
+    "start": 11.52,
+    "end": 11.76
+  },
+  {
+    "id": "w29",
+    "text": "deliberately",
+    "start": 11.76,
+    "end": 12.48
+  },
+  {
+    "id": "w30",
+    "text": "show",
+    "start": 12.48,
+    "end": 12.88
+  },
+  {
+    "id": "w31",
+    "text": "durations,",
+    "start": 12.88,
+    "end": 13.76
+  },
+  {
+    "id": "w32",
+    "text": "not",
+    "start": 13.76,
+    "end": 14.08
+  },
+  {
+    "id": "w33",
+    "text": "dates.",
+    "start": 14.08,
+    "end": 14.8
+  },
+  {
+    "id": "w34",
+    "text": "We'll",
+    "start": 14.8,
+    "end": 15.2
+  },
+  {
+    "id": "w35",
+    "text": "set",
+    "start": 15.2,
+    "end": 15.44
+  },
+  {
+    "id": "w36",
+    "text": "real",
+    "start": 15.44,
+    "end": 15.68
+  },
+  {
+    "id": "w37",
+    "text": "dates",
+    "start": 15.68,
+    "end": 16
+  },
+  {
+    "id": "w38",
+    "text": "together",
+    "start": 16,
+    "end": 16.32
+  },
+  {
+    "id": "w39",
+    "text": "at",
+    "start": 16.32,
+    "end": 16.48
+  },
+  {
+    "id": "w40",
+    "text": "kickoff,",
+    "start": 16.48,
+    "end": 17.28
+  },
+  {
+    "id": "w41",
+    "text": "around",
+    "start": 17.28,
+    "end": 17.6
+  },
+  {
+    "id": "w42",
+    "text": "your",
+    "start": 17.6,
+    "end": 17.76
+  },
+  {
+    "id": "w43",
+    "text": "team's",
+    "start": 17.76,
+    "end": 18.16
+  },
+  {
+    "id": "w44",
+    "text": "availability.",
+    "start": 18.16,
+    "end": 18.88
+  }
+]

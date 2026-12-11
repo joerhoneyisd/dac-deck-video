@@ -1,0 +1,422 @@
+[
+  {
+    "id": "w0",
+    "text": "This",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "is",
+    "start": 0.24,
+    "end": 0.4
+  },
+  {
+    "id": "w2",
+    "text": "a",
+    "start": 0.4,
+    "end": 0.56
+  },
+  {
+    "id": "w3",
+    "text": "short",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "id": "w4",
+    "text": "walk",
+    "start": 0.8,
+    "end": 1.12
+  },
+  {
+    "id": "w5",
+    "text": "through",
+    "start": 1.12,
+    "end": 1.44
+  },
+  {
+    "id": "w6",
+    "text": "of",
+    "start": 1.44,
+    "end": 1.52
+  },
+  {
+    "id": "w7",
+    "text": "the",
+    "start": 1.52,
+    "end": 1.68
+  },
+  {
+    "id": "w8",
+    "text": "discovery",
+    "start": 1.68,
+    "end": 2.32
+  },
+  {
+    "id": "w9",
+    "text": "estimate",
+    "start": 2.32,
+    "end": 2.8
+  },
+  {
+    "id": "w10",
+    "text": "for",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "id": "w11",
+    "text": "redesigning",
+    "start": 2.96,
+    "end": 3.76
+  },
+  {
+    "id": "w12",
+    "text": "two",
+    "start": 3.76,
+    "end": 4
+  },
+  {
+    "id": "w13",
+    "text": "of",
+    "start": 4,
+    "end": 4.16
+  },
+  {
+    "id": "w14",
+    "text": "the",
+    "start": 4.16,
+    "end": 4.24
+  },
+  {
+    "id": "w15",
+    "text": "department's",
+    "start": 4.24,
+    "end": 4.88
+  },
+  {
+    "id": "w16",
+    "text": "websites,",
+    "start": 4.88,
+    "end": 5.76
+  },
+  {
+    "id": "w17",
+    "text": "LACoyArts.org",
+    "start": 5.76,
+    "end": 7.68
+  },
+  {
+    "id": "w18",
+    "text": "and",
+    "start": 7.68,
+    "end": 8
+  },
+  {
+    "id": "w19",
+    "text": "LACoyAtsedCollective.org.",
+    "start": 8,
+    "end": 11.04
+  },
+  {
+    "id": "w20",
+    "text": "You'll",
+    "start": 11.04,
+    "end": 11.44
+  },
+  {
+    "id": "w21",
+    "text": "also",
+    "start": 11.44,
+    "end": 11.68
+  },
+  {
+    "id": "w22",
+    "text": "receive",
+    "start": 11.68,
+    "end": 12.08
+  },
+  {
+    "id": "w23",
+    "text": "the",
+    "start": 12.08,
+    "end": 12.24
+  },
+  {
+    "id": "w24",
+    "text": "full",
+    "start": 12.24,
+    "end": 12.56
+  },
+  {
+    "id": "w25",
+    "text": "written",
+    "start": 12.56,
+    "end": 13.12
+  },
+  {
+    "id": "w26",
+    "text": "estimate,",
+    "start": 13.12,
+    "end": 13.76
+  },
+  {
+    "id": "w27",
+    "text": "so",
+    "start": 13.76,
+    "end": 13.92
+  },
+  {
+    "id": "w28",
+    "text": "we'll",
+    "start": 14,
+    "end": 14.32
+  },
+  {
+    "id": "w29",
+    "text": "keep",
+    "start": 14.32,
+    "end": 14.56
+  },
+  {
+    "id": "w30",
+    "text": "this",
+    "start": 14.56,
+    "end": 14.72
+  },
+  {
+    "id": "w31",
+    "text": "at",
+    "start": 14.72,
+    "end": 14.88
+  },
+  {
+    "id": "w32",
+    "text": "the",
+    "start": 14.88,
+    "end": 15.04
+  },
+  {
+    "id": "w33",
+    "text": "big",
+    "start": 15.04,
+    "end": 15.36
+  },
+  {
+    "id": "w34",
+    "text": "picture",
+    "start": 15.36,
+    "end": 15.76
+  },
+  {
+    "id": "w35",
+    "text": "level.",
+    "start": 15.76,
+    "end": 16.4
+  },
+  {
+    "id": "w36",
+    "text": "Discovery",
+    "start": 16.4,
+    "end": 17.2
+  },
+  {
+    "id": "w37",
+    "text": "is",
+    "start": 17.2,
+    "end": 17.44
+  },
+  {
+    "id": "w38",
+    "text": "the",
+    "start": 17.44,
+    "end": 17.68
+  },
+  {
+    "id": "w39",
+    "text": "first",
+    "start": 17.68,
+    "end": 17.92
+  },
+  {
+    "id": "w40",
+    "text": "phase",
+    "start": 17.92,
+    "end": 18.48
+  },
+  {
+    "id": "w41",
+    "text": "only.",
+    "start": 18.48,
+    "end": 19.12
+  },
+  {
+    "id": "w42",
+    "text": "About",
+    "start": 19.12,
+    "end": 19.44
+  },
+  {
+    "id": "w43",
+    "text": "seven",
+    "start": 19.44,
+    "end": 19.84
+  },
+  {
+    "id": "w44",
+    "text": "weeks,",
+    "start": 19.84,
+    "end": 20.48
+  },
+  {
+    "id": "w45",
+    "text": "155",
+    "start": 20.48,
+    "end": 21.6
+  },
+  {
+    "id": "w46",
+    "text": "hours",
+    "start": 21.6,
+    "end": 21.92
+  },
+  {
+    "id": "w47",
+    "text": "of",
+    "start": 21.92,
+    "end": 22.08
+  },
+  {
+    "id": "w48",
+    "text": "work,",
+    "start": 22.08,
+    "end": 22.64
+  },
+  {
+    "id": "w49",
+    "text": "ending",
+    "start": 22.64,
+    "end": 23.04
+  },
+  {
+    "id": "w50",
+    "text": "in",
+    "start": 23.04,
+    "end": 23.28
+  },
+  {
+    "id": "w51",
+    "text": "four",
+    "start": 23.28,
+    "end": 23.6
+  },
+  {
+    "id": "w52",
+    "text": "deliverables.",
+    "start": 23.6,
+    "end": 24.72
+  },
+  {
+    "id": "w53",
+    "text": "It",
+    "start": 24.72,
+    "end": 24.96
+  },
+  {
+    "id": "w54",
+    "text": "doesn't",
+    "start": 24.96,
+    "end": 25.36
+  },
+  {
+    "id": "w55",
+    "text": "design",
+    "start": 25.36,
+    "end": 25.84
+  },
+  {
+    "id": "w56",
+    "text": "or",
+    "start": 25.84,
+    "end": 26
+  },
+  {
+    "id": "w57",
+    "text": "build",
+    "start": 26,
+    "end": 26.32
+  },
+  {
+    "id": "w58",
+    "text": "the",
+    "start": 26.32,
+    "end": 26.48
+  },
+  {
+    "id": "w59",
+    "text": "new",
+    "start": 26.48,
+    "end": 26.72
+  },
+  {
+    "id": "w60",
+    "text": "sites.",
+    "start": 26.72,
+    "end": 27.36
+  },
+  {
+    "id": "w61",
+    "text": "It",
+    "start": 27.36,
+    "end": 27.6
+  },
+  {
+    "id": "w62",
+    "text": "produces",
+    "start": 27.6,
+    "end": 28.08
+  },
+  {
+    "id": "w63",
+    "text": "the",
+    "start": 28.08,
+    "end": 28.32
+  },
+  {
+    "id": "w64",
+    "text": "plan",
+    "start": 28.32,
+    "end": 28.64
+  },
+  {
+    "id": "w65",
+    "text": "the",
+    "start": 28.8,
+    "end": 28.96
+  },
+  {
+    "id": "w66",
+    "text": "design",
+    "start": 28.96,
+    "end": 29.28
+  },
+  {
+    "id": "w67",
+    "text": "and",
+    "start": 29.28,
+    "end": 29.44
+  },
+  {
+    "id": "w68",
+    "text": "build",
+    "start": 29.44,
+    "end": 29.84
+  },
+  {
+    "id": "w69",
+    "text": "follow.",
+    "start": 29.84,
+    "end": 30.32
+  }
+]

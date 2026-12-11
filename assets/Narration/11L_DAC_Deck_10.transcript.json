@@ -1,0 +1,338 @@
+[
+  {
+    "id": "w0",
+    "text": "Discovery",
+    "start": 0,
+    "end": 0.8
+  },
+  {
+    "id": "w1",
+    "text": "needs",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "id": "w2",
+    "text": "some",
+    "start": 1.04,
+    "end": 1.2
+  },
+  {
+    "id": "w3",
+    "text": "of",
+    "start": 1.2,
+    "end": 1.28
+  },
+  {
+    "id": "w4",
+    "text": "your",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "team's",
+    "start": 1.52,
+    "end": 2.08
+  },
+  {
+    "id": "w6",
+    "text": "time",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "id": "w7",
+    "text": "too.",
+    "start": 2.32,
+    "end": 3.04
+  },
+  {
+    "id": "w8",
+    "text": "5",
+    "start": 3.04,
+    "end": 3.36
+  },
+  {
+    "id": "w9",
+    "text": "Rolls.",
+    "start": 3.52,
+    "end": 4.32
+  },
+  {
+    "id": "w10",
+    "text": "A",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "id": "w11",
+    "text": "point",
+    "start": 4.48,
+    "end": 4.64
+  },
+  {
+    "id": "w12",
+    "text": "of",
+    "start": 4.8,
+    "end": 4.96
+  },
+  {
+    "id": "w13",
+    "text": "contact",
+    "start": 4.96,
+    "end": 5.44
+  },
+  {
+    "id": "w14",
+    "text": "for",
+    "start": 5.44,
+    "end": 5.68
+  },
+  {
+    "id": "w15",
+    "text": "meetings,",
+    "start": 5.68,
+    "end": 6.32
+  },
+  {
+    "id": "w16",
+    "text": "questions,",
+    "start": 6.32,
+    "end": 6.88
+  },
+  {
+    "id": "w17",
+    "text": "and",
+    "start": 6.88,
+    "end": 7.12
+  },
+  {
+    "id": "w18",
+    "text": "introductions.",
+    "start": 7.12,
+    "end": 8.4
+  },
+  {
+    "id": "w19",
+    "text": "Content,",
+    "start": 8.4,
+    "end": 9.28
+  },
+  {
+    "id": "w20",
+    "text": "technical",
+    "start": 9.28,
+    "end": 9.92
+  },
+  {
+    "id": "w21",
+    "text": "and",
+    "start": 9.92,
+    "end": 10.08
+  },
+  {
+    "id": "w22",
+    "text": "communications",
+    "start": 10.08,
+    "end": 10.96
+  },
+  {
+    "id": "w23",
+    "text": "reviewers,",
+    "start": 10.96,
+    "end": 11.68
+  },
+  {
+    "id": "w24",
+    "text": "and",
+    "start": 11.84,
+    "end": 12.16
+  },
+  {
+    "id": "w25",
+    "text": "the",
+    "start": 12.16,
+    "end": 12.32
+  },
+  {
+    "id": "w26",
+    "text": "business",
+    "start": 12.32,
+    "end": 12.72
+  },
+  {
+    "id": "w27",
+    "text": "stakeholders",
+    "start": 12.72,
+    "end": 13.52
+  },
+  {
+    "id": "w28",
+    "text": "who",
+    "start": 13.52,
+    "end": 13.76
+  },
+  {
+    "id": "w29",
+    "text": "review",
+    "start": 13.76,
+    "end": 14.16
+  },
+  {
+    "id": "w30",
+    "text": "and",
+    "start": 14.16,
+    "end": 14.4
+  },
+  {
+    "id": "w31",
+    "text": "sign",
+    "start": 14.4,
+    "end": 14.72
+  },
+  {
+    "id": "w32",
+    "text": "off.",
+    "start": 14.72,
+    "end": 15.36
+  },
+  {
+    "id": "w33",
+    "text": "We",
+    "start": 15.36,
+    "end": 15.6
+  },
+  {
+    "id": "w34",
+    "text": "estimate",
+    "start": 15.6,
+    "end": 16.24
+  },
+  {
+    "id": "w35",
+    "text": "about",
+    "start": 16.24,
+    "end": 16.48
+  },
+  {
+    "id": "w36",
+    "text": "80",
+    "start": 16.48,
+    "end": 17.04
+  },
+  {
+    "id": "w37",
+    "text": "hours",
+    "start": 17.04,
+    "end": 17.36
+  },
+  {
+    "id": "w38",
+    "text": "from",
+    "start": 17.36,
+    "end": 17.52
+  },
+  {
+    "id": "w39",
+    "text": "your",
+    "start": 17.52,
+    "end": 17.76
+  },
+  {
+    "id": "w40",
+    "text": "side",
+    "start": 17.76,
+    "end": 18.08
+  },
+  {
+    "id": "w41",
+    "text": "in",
+    "start": 18.08,
+    "end": 18.24
+  },
+  {
+    "id": "w42",
+    "text": "total,",
+    "start": 18.24,
+    "end": 18.72
+  },
+  {
+    "id": "w43",
+    "text": "spread",
+    "start": 18.72,
+    "end": 19.12
+  },
+  {
+    "id": "w44",
+    "text": "over",
+    "start": 19.12,
+    "end": 19.36
+  },
+  {
+    "id": "w45",
+    "text": "the",
+    "start": 19.36,
+    "end": 19.52
+  },
+  {
+    "id": "w46",
+    "text": "seven",
+    "start": 19.52,
+    "end": 19.84
+  },
+  {
+    "id": "w47",
+    "text": "weeks.",
+    "start": 19.84,
+    "end": 20.64
+  },
+  {
+    "id": "w48",
+    "text": "One",
+    "start": 20.64,
+    "end": 21.04
+  },
+  {
+    "id": "w49",
+    "text": "person",
+    "start": 21.04,
+    "end": 21.36
+  },
+  {
+    "id": "w50",
+    "text": "can",
+    "start": 21.36,
+    "end": 21.6
+  },
+  {
+    "id": "w51",
+    "text": "hold",
+    "start": 21.6,
+    "end": 21.92
+  },
+  {
+    "id": "w52",
+    "text": "more",
+    "start": 21.92,
+    "end": 22.08
+  },
+  {
+    "id": "w53",
+    "text": "than",
+    "start": 22.08,
+    "end": 22.24
+  },
+  {
+    "id": "w54",
+    "text": "one",
+    "start": 22.24,
+    "end": 22.48
+  },
+  {
+    "id": "w55",
+    "text": "role.",
+    "start": 22.48,
+    "end": 22.96
+  }
+]

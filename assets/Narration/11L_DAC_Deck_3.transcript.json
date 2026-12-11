@@ -1,0 +1,362 @@
+[
+  {
+    "id": "w0",
+    "text": "This",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "isn't",
+    "start": 0.32,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "new",
+    "start": 0.64,
+    "end": 0.88
+  },
+  {
+    "id": "w3",
+    "text": "for",
+    "start": 0.88,
+    "end": 1.12
+  },
+  {
+    "id": "w4",
+    "text": "us.",
+    "start": 1.12,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "For",
+    "start": 1.52,
+    "end": 1.76
+  },
+  {
+    "id": "w6",
+    "text": "YouthLink",
+    "start": 1.76,
+    "end": 2.48
+  },
+  {
+    "id": "w7",
+    "text": "LA,",
+    "start": 2.56,
+    "end": 3.04
+  },
+  {
+    "id": "w8",
+    "text": "with",
+    "start": 3.04,
+    "end": 3.2
+  },
+  {
+    "id": "w9",
+    "text": "the",
+    "start": 3.2,
+    "end": 3.36
+  },
+  {
+    "id": "w10",
+    "text": "Department",
+    "start": 3.36,
+    "end": 3.76
+  },
+  {
+    "id": "w11",
+    "text": "of",
+    "start": 3.76,
+    "end": 3.92
+  },
+  {
+    "id": "w12",
+    "text": "Youth",
+    "start": 3.92,
+    "end": 4.24
+  },
+  {
+    "id": "w13",
+    "text": "Development,",
+    "start": 4.24,
+    "end": 5.12
+  },
+  {
+    "id": "w14",
+    "text": "we",
+    "start": 5.12,
+    "end": 5.36
+  },
+  {
+    "id": "w15",
+    "text": "started",
+    "start": 5.36,
+    "end": 5.76
+  },
+  {
+    "id": "w16",
+    "text": "with",
+    "start": 5.76,
+    "end": 5.92
+  },
+  {
+    "id": "w17",
+    "text": "an",
+    "start": 5.92,
+    "end": 6.16
+  },
+  {
+    "id": "w18",
+    "text": "in-person",
+    "start": 6.16,
+    "end": 6.72
+  },
+  {
+    "id": "w19",
+    "text": "listening",
+    "start": 6.72,
+    "end": 7.28
+  },
+  {
+    "id": "w20",
+    "text": "session,",
+    "start": 7.28,
+    "end": 7.92
+  },
+  {
+    "id": "w21",
+    "text": "turned",
+    "start": 7.92,
+    "end": 8.32
+  },
+  {
+    "id": "w22",
+    "text": "what",
+    "start": 8.32,
+    "end": 8.48
+  },
+  {
+    "id": "w23",
+    "text": "we",
+    "start": 8.48,
+    "end": 8.64
+  },
+  {
+    "id": "w24",
+    "text": "heard",
+    "start": 8.64,
+    "end": 9.12
+  },
+  {
+    "id": "w25",
+    "text": "into",
+    "start": 9.12,
+    "end": 9.36
+  },
+  {
+    "id": "w26",
+    "text": "a",
+    "start": 9.36,
+    "end": 9.44
+  },
+  {
+    "id": "w27",
+    "text": "series",
+    "start": 9.44,
+    "end": 9.76
+  },
+  {
+    "id": "w28",
+    "text": "of",
+    "start": 9.76,
+    "end": 9.84
+  },
+  {
+    "id": "w29",
+    "text": "mock-ups,",
+    "start": 9.84,
+    "end": 10.8
+  },
+  {
+    "id": "w30",
+    "text": "and",
+    "start": 10.8,
+    "end": 10.96
+  },
+  {
+    "id": "w31",
+    "text": "gathered",
+    "start": 10.96,
+    "end": 11.52
+  },
+  {
+    "id": "w32",
+    "text": "feedback",
+    "start": 11.52,
+    "end": 12
+  },
+  {
+    "id": "w33",
+    "text": "in",
+    "start": 12,
+    "end": 12.16
+  },
+  {
+    "id": "w34",
+    "text": "multiple",
+    "start": 12.16,
+    "end": 12.64
+  },
+  {
+    "id": "w35",
+    "text": "rounds.",
+    "start": 12.64,
+    "end": 13.52
+  },
+  {
+    "id": "w36",
+    "text": "For",
+    "start": 13.52,
+    "end": 13.76
+  },
+  {
+    "id": "w37",
+    "text": "arts",
+    "start": 13.76,
+    "end": 14.24
+  },
+  {
+    "id": "w38",
+    "text": "and",
+    "start": 14.24,
+    "end": 14.4
+  },
+  {
+    "id": "w39",
+    "text": "culture,",
+    "start": 14.4,
+    "end": 15.04
+  },
+  {
+    "id": "w40",
+    "text": "discovery",
+    "start": 15.04,
+    "end": 15.84
+  },
+  {
+    "id": "w41",
+    "text": "is",
+    "start": 15.84,
+    "end": 16.08
+  },
+  {
+    "id": "w42",
+    "text": "that",
+    "start": 16.08,
+    "end": 16.32
+  },
+  {
+    "id": "w43",
+    "text": "first",
+    "start": 16.32,
+    "end": 16.56
+  },
+  {
+    "id": "w44",
+    "text": "listening",
+    "start": 16.56,
+    "end": 17.12
+  },
+  {
+    "id": "w45",
+    "text": "step,",
+    "start": 17.12,
+    "end": 17.68
+  },
+  {
+    "id": "w46",
+    "text": "done",
+    "start": 17.68,
+    "end": 18.08
+  },
+  {
+    "id": "w47",
+    "text": "thoroughly.",
+    "start": 18.08,
+    "end": 19.04
+  },
+  {
+    "id": "w48",
+    "text": "Mock-ups",
+    "start": 19.04,
+    "end": 19.84
+  },
+  {
+    "id": "w49",
+    "text": "come",
+    "start": 19.84,
+    "end": 20.08
+  },
+  {
+    "id": "w50",
+    "text": "later,",
+    "start": 20.08,
+    "end": 20.48
+  },
+  {
+    "id": "w51",
+    "text": "in",
+    "start": 20.48,
+    "end": 20.64
+  },
+  {
+    "id": "w52",
+    "text": "the",
+    "start": 20.64,
+    "end": 20.8
+  },
+  {
+    "id": "w53",
+    "text": "design",
+    "start": 20.8,
+    "end": 21.2
+  },
+  {
+    "id": "w54",
+    "text": "phase,",
+    "start": 21.2,
+    "end": 21.84
+  },
+  {
+    "id": "w55",
+    "text": "built",
+    "start": 21.84,
+    "end": 22.24
+  },
+  {
+    "id": "w56",
+    "text": "on",
+    "start": 22.24,
+    "end": 22.4
+  },
+  {
+    "id": "w57",
+    "text": "what",
+    "start": 22.4,
+    "end": 22.64
+  },
+  {
+    "id": "w58",
+    "text": "discovery",
+    "start": 22.64,
+    "end": 23.28
+  },
+  {
+    "id": "w59",
+    "text": "finds.",
+    "start": 23.28,
+    "end": 23.84
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "w0",
+    "text": "Weeks",
+    "start": 0.08,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "four",
+    "start": 0.56,
+    "end": 0.88
+  },
+  {
+    "id": "w2",
+    "text": "to",
+    "start": 0.88,
+    "end": 1.12
+  },
+  {
+    "id": "w3",
+    "text": "seven.",
+    "start": 1.12,
+    "end": 1.76
+  },
+  {
+    "id": "w4",
+    "text": "Everything",
+    "start": 1.76,
+    "end": 2.24
+  },
+  {
+    "id": "w5",
+    "text": "we've",
+    "start": 2.24,
+    "end": 2.56
+  },
+  {
+    "id": "w6",
+    "text": "gathered",
+    "start": 2.56,
+    "end": 3.12
+  },
+  {
+    "id": "w7",
+    "text": "goes",
+    "start": 3.12,
+    "end": 3.52
+  },
+  {
+    "id": "w8",
+    "text": "in.",
+    "start": 3.52,
+    "end": 4
+  },
+  {
+    "id": "w9",
+    "text": "A",
+    "start": 4,
+    "end": 4.24
+  },
+  {
+    "id": "w10",
+    "text": "plan",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "id": "w11",
+    "text": "comes",
+    "start": 4.72,
+    "end": 5.12
+  },
+  {
+    "id": "w12",
+    "text": "out.",
+    "start": 5.12,
+    "end": 5.68
+  },
+  {
+    "id": "w13",
+    "text": "A",
+    "start": 5.68,
+    "end": 5.84
+  },
+  {
+    "id": "w14",
+    "text": "content",
+    "start": 5.84,
+    "end": 6.32
+  },
+  {
+    "id": "w15",
+    "text": "strategy,",
+    "start": 6.32,
+    "end": 7.12
+  },
+  {
+    "id": "w16",
+    "text": "technical,",
+    "start": 7.12,
+    "end": 7.84
+  },
+  {
+    "id": "w17",
+    "text": "accessibility,",
+    "start": 7.84,
+    "end": 8.64
+  },
+  {
+    "id": "w18",
+    "text": "and",
+    "start": 8.64,
+    "end": 8.8
+  },
+  {
+    "id": "w19",
+    "text": "governance",
+    "start": 8.8,
+    "end": 9.52
+  },
+  {
+    "id": "w20",
+    "text": "recommendations,",
+    "start": 9.52,
+    "end": 10.56
+  },
+  {
+    "id": "w21",
+    "text": "a",
+    "start": 10.56,
+    "end": 10.72
+  },
+  {
+    "id": "w22",
+    "text": "roadmap,",
+    "start": 10.72,
+    "end": 11.52
+  },
+  {
+    "id": "w23",
+    "text": "and",
+    "start": 11.52,
+    "end": 11.76
+  },
+  {
+    "id": "w24",
+    "text": "a",
+    "start": 11.76,
+    "end": 11.92
+  },
+  {
+    "id": "w25",
+    "text": "real",
+    "start": 11.92,
+    "end": 12.08
+  },
+  {
+    "id": "w26",
+    "text": "cost",
+    "start": 12.24,
+    "end": 12.56
+  },
+  {
+    "id": "w27",
+    "text": "estimate",
+    "start": 12.56,
+    "end": 13.04
+  },
+  {
+    "id": "w28",
+    "text": "for",
+    "start": 13.04,
+    "end": 13.2
+  },
+  {
+    "id": "w29",
+    "text": "the",
+    "start": 13.2,
+    "end": 13.28
+  },
+  {
+    "id": "w30",
+    "text": "phases",
+    "start": 13.28,
+    "end": 13.76
+  },
+  {
+    "id": "w31",
+    "text": "ahead.",
+    "start": 13.76,
+    "end": 14.24
+  }
+]
