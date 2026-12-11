@@ -4,56 +4,308 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-    <style>
-      /* Placeholders: replace all three with the film's own palette and display face. */
-      :root {
-        --ground: #000;
-        --ink: #ffffff;
-        --font-display: sans-serif;
-      }
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      html,
-      body {
-        margin: 0;
-        width: 1920px;
-        height: 1080px;
-        overflow: hidden;
-        background: var(--ground);
-      }
-      #root {
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: var(--font-display);
-      }
-      #title {
-        color: var(--ink);
-        font-size: 72px;
-        font-weight: 600;
-        letter-spacing: -0.03em;
-      }
-    </style>
+    <!-- Layout and colours ported from ../dac-deck/deck.css -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- The deck's builds as GSAP moves, shared by every slide -->
+    <script src="deck-kit.js"></script>
   </head>
   <body>
+    <!-- Laid out by tools/retime.py from the narration clips' lengths. -->
     <div
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="10"
+      data-duration="254.386"
       data-width="1920"
       data-height="1080"
     >
-      <h1 id="title" class="clip" data-start="0" data-duration="10" data-track-index="0">Title</h1>
+      <!-- Slides 1-12 of the deck (the empty standby slide is left out).
+           Each overlaps the next by 0.64s, while one slides out and the next slides in. -->
+      <div
+        id="slide-01"
+        class="clip"
+        data-composition-id="slide-01"
+        data-composition-src="compositions/slide-01.html"
+        data-start="0"
+        data-duration="32.673"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1"
+      ></div>
+      <div
+        id="slide-02"
+        class="clip"
+        data-composition-id="slide-02"
+        data-composition-src="compositions/slide-02.html"
+        data-start="32.033"
+        data-duration="18.358"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 2"
+      ></div>
+      <div
+        id="slide-03"
+        class="clip"
+        data-composition-id="slide-03"
+        data-composition-src="compositions/slide-03.html"
+        data-start="49.75"
+        data-duration="26.194"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 3"
+      ></div>
+      <div
+        id="slide-04"
+        class="clip"
+        data-composition-id="slide-04"
+        data-composition-src="compositions/slide-04.html"
+        data-start="75.304"
+        data-duration="16.033"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 4"
+      ></div>
+      <div
+        id="slide-05"
+        class="clip"
+        data-composition-id="slide-05"
+        data-composition-src="compositions/slide-05.html"
+        data-start="90.697"
+        data-duration="21.231"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 5"
+      ></div>
+      <div
+        id="slide-06"
+        class="clip"
+        data-composition-id="slide-06"
+        data-composition-src="compositions/slide-06.html"
+        data-start="111.288"
+        data-duration="26.351"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 6"
+      ></div>
+      <div
+        id="slide-07"
+        class="clip"
+        data-composition-id="slide-07"
+        data-composition-src="compositions/slide-07.html"
+        data-start="136.999"
+        data-duration="22.198"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 7"
+      ></div>
+      <div
+        id="slide-08"
+        class="clip"
+        data-composition-id="slide-08"
+        data-composition-src="compositions/slide-08.html"
+        data-start="158.557"
+        data-duration="16.607"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 8"
+      ></div>
+      <div
+        id="slide-09"
+        class="clip"
+        data-composition-id="slide-09"
+        data-composition-src="compositions/slide-09.html"
+        data-start="174.524"
+        data-duration="18.593"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 9"
+      ></div>
+      <div
+        id="slide-10"
+        class="clip"
+        data-composition-id="slide-10"
+        data-composition-src="compositions/slide-10.html"
+        data-start="192.476"
+        data-duration="25.306"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 10"
+      ></div>
+      <div
+        id="slide-11"
+        class="clip"
+        data-composition-id="slide-11"
+        data-composition-src="compositions/slide-11.html"
+        data-start="217.143"
+        data-duration="26.273"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 11"
+      ></div>
+      <div
+        id="slide-12"
+        class="clip"
+        data-composition-id="slide-12"
+        data-composition-src="compositions/slide-12.html"
+        data-start="242.775"
+        data-duration="11.611"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 12"
+      ></div>
+
+      <!-- Held in place across slides: footer and page number, week tracker, progress bar -->
+      <div
+        id="chrome"
+        class="clip"
+        data-composition-id="chrome"
+        data-composition-src="compositions/chrome.html"
+        data-start="0"
+        data-duration="254.386"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 50"
+      ></div>
+
+      <!-- Narration, one clip per slide -->
+      <audio
+        id="narration-01"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_1.mp3"
+        data-start="0.8"
+        data-duration="30.433"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-02"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_2.mp3"
+        data-start="32.833"
+        data-duration="16.117"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-03"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_3.mp3"
+        data-start="50.55"
+        data-duration="23.954"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-04"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_4.mp3"
+        data-start="76.104"
+        data-duration="13.793"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-05"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_5.mp3"
+        data-start="91.497"
+        data-duration="18.991"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-06"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_6.mp3"
+        data-start="112.088"
+        data-duration="24.111"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-07"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_7.mp3"
+        data-start="137.799"
+        data-duration="19.957"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-08"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_8.mp3"
+        data-start="159.357"
+        data-duration="14.367"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-09"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_9.mp3"
+        data-start="175.324"
+        data-duration="16.353"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-10"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_10.mp3"
+        data-start="193.276"
+        data-duration="23.066"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-11"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_11.mp3"
+        data-start="217.943"
+        data-duration="24.033"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
+      <audio
+        id="narration-12"
+        class="clip"
+        src="assets/Narration/11L_DAC_Deck_12.mp3"
+        data-start="243.575"
+        data-duration="7.811"
+        data-track-index="2"
+        data-volume="1"
+      ></audio>
     </div>
     <script>
+      window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      // Example: tl.fromTo("#title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0);
       window.__timelines["main"] = tl;
       tl.seek(0);
     </script>
