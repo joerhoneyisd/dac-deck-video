@@ -30,17 +30,20 @@ def r(x):
 clips = [f"assets/Narration/11L_DAC_Deck_{n}.mp3" for n in range(1, N + 1)]
 lens = [length(os.path.join(ROOT, c)) for c in clips]
 
+# Round once, here, and derive every length from the rounded starts: a slide
+# leaves exactly when the next arrives, and at the start of a move the slides
+# travel ~17 px per ms, so even 1 ms of drift opens a visible gap.
 starts, t = [], 0.0
 for L in lens:
-    starts.append(t)
+    starts.append(round(t, 3))
     t += LEAD + L + GAP
-end = starts[-1] + LEAD + lens[-1] + TAIL
+end = round(starts[-1] + LEAD + lens[-1] + TAIL, 3)
 
 scenes, audio = [], []
 for i in range(N):
     n = i + 1
     sid = f"slide-{n:02d}"
-    dur = (starts[i + 1] - starts[i] + SLIDE) if n < N else end - starts[i]
+    dur = round((starts[i + 1] - starts[i] + SLIDE) if n < N else end - starts[i], 3)
     scenes.append(f'''      <div
         id="{sid}"
         class="clip"
