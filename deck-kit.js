@@ -181,6 +181,12 @@
         tl.fromTo(el, { yPercent: 100, y: 20 }, Object.assign({ yPercent: 0, y: 0 }, go), d);
       } else if (a === "left") {
         tl.fromTo(el, { xPercent: -100, x: -20 }, Object.assign({ xPercent: 0, x: 0 }, go), d);
+      } else if (a === "reveal") {
+        // grows up from its bottom edge through a clip with rounded corners,
+        // so the top corners stay round at every height
+        var r = getComputedStyle(el.parentElement).borderTopLeftRadius || "0px";
+        tl.fromTo(el, { clipPath: "inset(100% 0% 0% 0% round " + r + ")" },
+          Object.assign({ clipPath: "inset(0% 0% 0% 0% round " + r + ")" }, go), d);
       } else if (a === "grow" || a === "growy") {
         var o = el.style.transformOrigin || (a === "grow" ? "left center" : "center bottom");
         var p = a === "grow" ? "scaleX" : "scaleY";
