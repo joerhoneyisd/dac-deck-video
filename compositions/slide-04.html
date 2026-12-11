@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 4 · Five workstreams (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-04" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up">How discovery works</div>
+          <h2 data-a="up">Five workstreams, about seven weeks</h2>
+        </div>
+        <div class="body">
+          <div class="streams">
+            <div class="stream" style="--c: var(--pm)">
+              <div class="bar" data-a="grow"></div>
+              <i data-icon="calendar" data-a="draw"></i>
+              <div class="hrs" data-a="up">15<small>hrs</small></div>
+              <h4 data-a="up">Project management</h4>
+              <p data-a="up">
+                Meetings, reviews and approvals, start to finish
+              </p>
+              <div class="label when" data-a="up">All 7 weeks</div>
+            </div>
+            <div class="stream" style="--c: var(--cs)">
+              <div class="bar" data-a="grow"></div>
+              <i data-icon="search" data-a="draw"></i>
+              <div class="hrs" data-a="up">25<small>hrs</small></div>
+              <h4 data-a="up">Current state assessment</h4>
+              <p data-a="up">An honest baseline of today's sites</p>
+              <div class="label when" data-a="up">Weeks 1–3</div>
+            </div>
+            <div class="stream" style="--c: var(--inv)">
+              <div class="bar" data-a="grow"></div>
+              <i data-icon="stack" data-a="draw"></i>
+              <div class="hrs" data-a="up">15<small>hrs</small></div>
+              <h4 data-a="up">Website content inventory</h4>
+              <p data-a="up">Every page, document and asset, counted</p>
+              <div class="label when" data-a="up">Weeks 2–3</div>
+            </div>
+            <div class="stream" style="--c: var(--stk)">
+              <div class="bar" data-a="grow"></div>
+              <i data-icon="people" data-a="draw"></i>
+              <div class="hrs" data-a="up">40<small>hrs</small></div>
+              <h4 data-a="up">Stakeholder discovery</h4>
+              <p data-a="up">Goals, audiences and requirements</p>
+              <div class="label when" data-a="up">Weeks 1–4</div>
+            </div>
+            <div class="stream" style="--c: var(--ana)">
+              <div class="bar" data-a="grow"></div>
+              <i data-icon="chart" data-a="draw"></i>
+              <div class="hrs" data-a="up">60<small>hrs</small></div>
+              <h4 data-a="up">Analysis and documentation</h4>
+              <p data-a="up">Findings turned into a plan and roadmap</p>
+              <div class="label when" data-a="up">Weeks 4–7</div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-04", { fallback: 16.033 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-04"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 10 · Your team's part (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-10" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up">Working together</div>
+          <h2 data-a="up">Discovery is a joint effort: your team's part</h2>
+        </div>
+        <div class="body">
+          <div class="roles">
+            <div style="--c: var(--cs)">
+              <div class="label" data-a="up" style="color: var(--cs)">
+                Roles on your side
+              </div>
+              <div class="flow">
+                <div class="st">
+                  <span class="n" data-a="up">01</span>
+                  <div>
+                    <h4 data-a="up">Point of contact</h4>
+                    <p data-a="up">Joins meetings, answers general questions and connects us with the right people</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">02</span>
+                  <div>
+                    <h4 data-a="up">Content review</h4>
+                    <p data-a="up">Checks the content inventory and content findings</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">03</span>
+                  <div>
+                    <h4 data-a="up">Technical review</h4>
+                    <p data-a="up">Third-party vendors, integrations and security</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">04</span>
+                  <div>
+                    <h4 data-a="up">Communications review</h4>
+                    <p data-a="up">Reviews findings that affect how the Department communicates</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">05</span>
+                  <div>
+                    <h4 data-a="up">Business review and sign-off</h4>
+                    <p data-a="up">Stakeholders review the deliverables and approve them</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="m" style="padding: 0; margin: 0; border-radius: 6px; display: flex">
+              <div class="time" data-a="up" style="flex: 1">
+                <i data-icon="clock"></i>
+                <div class="label">Estimated time from your team</div>
+                <div class="big">~80<small>hours</small></div>
+                <p>
+                  Spread across the seven weeks. The schedule holds when
+                  reviews and answers come back quickly.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-10", { fallback: 25.307 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-10"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

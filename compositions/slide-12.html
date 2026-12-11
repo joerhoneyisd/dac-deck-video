@@ -1,0 +1,89 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 12 · Next steps (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-12" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide dark next" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up" style="--c: var(--sky)">
+            Next steps
+          </div>
+          <h2 data-a="up">From approval to a plan for both new websites</h2>
+          <div class="sites">
+            <span data-a="up">lacountyarts.org</span>
+            <span data-a="up">lacountyartsedcollective.org</span>
+          </div>
+        </div>
+        <div class="body">
+          <div class="nsteps">
+            <div class="nstep">
+              <i data-icon="check" data-a="draw"></i>
+              <div class="line" data-a="grow"></div>
+              <div class="label" data-a="up">Step 1</div>
+              <h3 data-a="up">Approve</h3>
+              <p data-a="up">
+                Discovery begins once the estimate is approved.
+              </p>
+            </div>
+            <div class="nstep">
+              <i data-icon="flag" data-a="draw"></i>
+              <div class="line" data-a="grow"></div>
+              <div class="label" data-a="up">Step 2</div>
+              <h3 data-a="up">Kick off</h3>
+              <p data-a="up">
+                Confirm stakeholders, set the calendar, share site access.
+              </p>
+            </div>
+            <div class="nstep">
+              <i data-icon="search" data-a="draw"></i>
+              <div class="line" data-a="grow"></div>
+              <div class="label" data-a="up">Step 3</div>
+              <h3 data-a="up">Run discovery</h3>
+              <p data-a="up">
+                About seven weeks across the five workstreams.
+              </p>
+            </div>
+            <div class="nstep">
+              <i data-icon="screen" data-a="draw"></i>
+              <div class="line" data-a="grow"></div>
+              <div class="label" data-a="up">Step 4</div>
+              <h3 data-a="up">Review findings</h3>
+              <p data-a="up">
+                The report, schedule and next-phase estimate, presented to
+                you.
+              </p>
+            </div>
+          </div>
+          <div class="contact">
+            <p data-a="up">
+              Questions about this estimate<br /><b>Quetzal Arellano</b>, LA
+              County Internal Services Department
+            </p>
+            <div class="thanks" data-a="up">Thank you</div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-12", { exit: false, fallback: 11.611 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-12"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

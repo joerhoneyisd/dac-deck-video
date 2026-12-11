@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 3 · We've done this before (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-03" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide proof no-shots" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up" style="--c: var(--stk)">
+            We have done this before
+          </div>
+          <h2 data-a="up">
+            Youth Link LA, for the Department of Youth Development
+          </h2>
+          <p class="lede" data-a="up">
+            A County website redesign shaped the same way we propose for Arts
+            &amp; Culture: listen first, show early, refine together.
+          </p>
+        </div>
+        <div class="body">
+          <div class="steps">
+            <div class="step" style="--c: var(--stk)">
+              <div class="top">
+                <i data-icon="talk" data-a="draw"></i>
+                <div class="rule" data-a="grow"></div>
+                <span class="num" data-a="up">01</span>
+              </div>
+              <h3 data-a="up">An in-person listening session</h3>
+              <p data-a="up">
+                We sat down with the team to hear their goals, frustrations
+                and who the site serves.
+              </p>
+            </div>
+            <div class="step" style="--c: var(--ana)">
+              <div class="top">
+                <i data-icon="layout" data-a="draw"></i>
+                <div class="rule" data-a="grow"></div>
+                <span class="num" data-a="up">02</span>
+              </div>
+              <h3 data-a="up">A series of mockups</h3>
+              <p data-a="up">
+                What we heard became pages people could see and react to.
+              </p>
+            </div>
+            <div class="step" style="--c: var(--inv)">
+              <div class="top">
+                <i data-icon="cycle" data-a="draw"></i>
+                <div class="rule" data-a="grow"></div>
+                <span class="num" data-a="up">03</span>
+              </div>
+              <h3 data-a="up">Feedback, and lots of it</h3>
+              <p data-a="up">
+                Each round of comments shaped the next version.
+              </p>
+            </div>
+          </div>
+          <p class="callout" data-a="up">
+            Discovery is where that listening happens for Arts &amp; Culture,
+            in full and on the record.
+          </p>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-03", { fallback: 26.194 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-03"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

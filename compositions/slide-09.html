@@ -1,0 +1,102 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 9 · Deliverables (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-09" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up" style="--c: var(--del)">
+            Deliverables
+          </div>
+          <h2 data-a="up">Discovery ends with four deliverables</h2>
+        </div>
+        <div class="body">
+          <div class="dels">
+            <div class="main">
+              <div class="dl">
+                <i data-icon="report" data-a="draw"></i>
+                <div>
+                  <div class="label" data-a="up">Deliverable 1</div>
+                  <h3 data-a="up">Discovery report</h3>
+                  <p data-a="up">
+                    Findings, recommendations, risks and strategic direction,
+                    in six sections
+                  </p>
+                </div>
+              </div>
+              <div class="sections">
+                <div class="s" data-a="left">
+                  <b>a</b>Current state assessment
+                </div>
+                <div class="s" data-a="left">
+                  <b>d</b>Information architecture
+                </div>
+                <div class="s" data-a="left">
+                  <b>b</b>Website content inventory
+                </div>
+                <div class="s" data-a="left"><b>e</b>Content strategy</div>
+                <div class="s" data-a="left">
+                  <b>c</b>Business requirements
+                </div>
+                <div class="s" data-a="left">
+                  <b>f</b>Technical recommendations
+                </div>
+              </div>
+            </div>
+            <div class="side">
+              <div class="dl">
+                <i data-icon="gantt" data-a="draw"></i>
+                <div>
+                  <div class="label" data-a="up">Deliverable 2</div>
+                  <h3 data-a="up">Project schedule</h3>
+                  <p data-a="up">
+                    Phases, milestones, dependencies and hours
+                  </p>
+                </div>
+              </div>
+              <div class="dl">
+                <i data-icon="coin" data-a="draw"></i>
+                <div>
+                  <div class="label" data-a="up">Deliverable 3</div>
+                  <h3 data-a="up">Cost estimate</h3>
+                  <p data-a="up">For the phases after discovery</p>
+                </div>
+              </div>
+              <div class="dl">
+                <i data-icon="screen" data-a="draw"></i>
+                <div>
+                  <div class="label" data-a="up">Deliverable 4</div>
+                  <h3 data-a="up">Discovery presentation</h3>
+                  <p data-a="up">
+                    Findings and approach, presented to your team
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-09", { fallback: 18.592 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-09"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,133 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 6 · Current state + inventory (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-06" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div
+            class="weeks"
+            data-from="1"
+            data-to="3"
+            style="--c: var(--cs)"
+          ></div>
+          <div class="eyebrow" data-a="up">
+            Current state assessment · Content inventory
+          </div>
+          <h2 data-a="up">
+            First, an honest look at the sites you have today
+          </h2>
+        </div>
+        <div class="body">
+          <div class="split">
+            <div style="--c: var(--cs)">
+              <div class="label" data-a="up" style="color: var(--cs)">
+                Four lenses · 25 hours
+              </div>
+              <div class="lenses">
+                <div class="lens">
+                  <h4 data-a="up">Visitor experience</h4>
+                  <p data-a="up">
+                    Structure, navigation and how easily people find things
+                  </p>
+                </div>
+                <div class="lens">
+                  <h4 data-a="up">Information architecture</h4>
+                  <p data-a="up">
+                    How content is organized, grouped and labeled
+                  </p>
+                </div>
+                <div class="lens">
+                  <h4 data-a="up">Accessibility</h4>
+                  <p data-a="up">
+                    Where the site stands and the compliance requirements
+                    ahead
+                  </p>
+                </div>
+                <div class="lens">
+                  <h4 data-a="up">Technical environment</h4>
+                  <p data-a="up">
+                    Hosting, domain, integrations and supporting tools
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div style="--c: var(--inv)">
+              <div class="label" data-a="up" style="color: var(--inv)">
+                Content inventory · 15 hours
+              </div>
+              <div class="flow">
+                <div class="st">
+                  <span class="n" data-a="up">01</span>
+                  <div>
+                    <h4 data-a="up">Count</h4>
+                    <p data-a="up">Every page, document and digital asset</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">02</span>
+                  <div>
+                    <h4 data-a="up">Sort</h4>
+                    <p data-a="up">
+                      Flag what's outdated, redundant or ready to merge
+                    </p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">03</span>
+                  <div>
+                    <h4 data-a="up">Assign</h4>
+                    <p data-a="up">Note who owns each piece, where known</p>
+                  </div>
+                </div>
+                <div class="st">
+                  <span class="n" data-a="up">04</span>
+                  <div>
+                    <h4 data-a="up">Recommend</h4>
+                    <p data-a="up">Keep, consolidate, archive or migrate</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="records">
+            <span class="label" data-a="up">The baseline records</span>
+            <span class="tag" style="--c: var(--good)" data-a="up"
+              >Strengths</span
+            >
+            <span class="tag" style="--c: var(--del)" data-a="up"
+              >Challenges</span
+            >
+            <span class="tag" style="--c: var(--risk)" data-a="up"
+              >Risks</span
+            >
+            <span class="tag" style="--c: var(--cs)" data-a="up"
+              >Opportunities</span
+            >
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-06", { fallback: 26.351 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-06"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,109 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 11 · Effort and cost (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-11" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up">Effort and cost</div>
+          <h2 data-a="up">155 hours of work, estimated at $30,457.50</h2>
+        </div>
+        <div class="body">
+          <div class="cost">
+            <div>
+              <div class="label" data-a="up">
+                Estimated hours by workstream
+              </div>
+              <div class="hbars">
+                <div class="n" data-a="up">Project management</div>
+                <div class="t" style="--c: var(--pm)">
+                  <div
+                    class="b"
+                    style="width: calc(15 / 60 * 86%)"
+                    data-a="grow"
+                  ></div>
+                  <span class="v" data-a="up">15</span>
+                </div>
+                <div class="n" data-a="up">Current state assessment</div>
+                <div class="t" style="--c: var(--cs)">
+                  <div
+                    class="b"
+                    style="width: calc(25 / 60 * 86%)"
+                    data-a="grow"
+                  ></div>
+                  <span class="v" data-a="up">25</span>
+                </div>
+                <div class="n" data-a="up">Content inventory</div>
+                <div class="t" style="--c: var(--inv)">
+                  <div
+                    class="b"
+                    style="width: calc(15 / 60 * 86%)"
+                    data-a="grow"
+                  ></div>
+                  <span class="v" data-a="up">15</span>
+                </div>
+                <div class="n" data-a="up">Stakeholder discovery</div>
+                <div class="t" style="--c: var(--stk)">
+                  <div
+                    class="b"
+                    style="width: calc(40 / 60 * 86%)"
+                    data-a="grow"
+                  ></div>
+                  <span class="v" data-a="up">40</span>
+                </div>
+                <div class="n" data-a="up">Analysis and documentation</div>
+                <div class="t" style="--c: var(--ana)">
+                  <div class="b" style="width: 86%" data-a="grow"></div>
+                  <span class="v" data-a="up">60</span>
+                </div>
+                <div class="tot" data-a="up">Total</div>
+                <div class="tot" data-a="up">155 hours</div>
+              </div>
+            </div>
+            <div
+              class="m"
+              style="padding: 0; margin: 0; border-radius: 6px; display: flex"
+            >
+              <div class="money" data-a="up" style="flex: 1">
+                <div class="label">Estimated labor cost</div>
+                <div class="big">$30,457.50</div>
+                <dl>
+                  <dt>Hours</dt>
+                  <dd>155</dd>
+                  <dt>Rate</dt>
+                  <dd>$196.50 an hour</dd>
+                </dl>
+                <p class="rate-note">
+                  Senior Application Developer rate. Discovery only: later
+                  phases are estimated separately, using the cost estimate
+                  discovery produces.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-11", { fallback: 26.272 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-11"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

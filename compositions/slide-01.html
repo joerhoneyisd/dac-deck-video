@@ -1,0 +1,84 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 1 · Cover (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-01" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide dark cover" data-hold>
+        <div class="left">
+          <div class="eyebrow" data-a="up">
+            LA County Department of Arts &amp; Culture
+          </div>
+          <h1>
+            <span data-a="up" style="display: block">Website redesign</span>
+            <span class="sub" data-a="up">The discovery phase</span>
+          </h1>
+          <div class="site">
+            <div data-a="up">lacountyarts.org</div>
+            <div data-a="up">lacountyartsedcollective.org</div>
+          </div>
+          <p class="lede" data-a="up">
+            What we will do, what you will receive, and how long it takes,
+            before any design or development begins.
+          </p>
+          <div class="by">
+            <div class="label" data-a="up">
+              Prepared for <b>Alexis Camins</b>
+            </div>
+            <div class="label" data-a="up">
+              Prepared by <b>Internal Services Department</b>
+            </div>
+          </div>
+        </div>
+        <div class="tiles">
+          <div class="tile w2">
+            <div class="fill g-cs" data-a="up">
+              <b>7</b><span>Weeks</span>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="fill g-inv center" data-a="up">
+              <i data-icon="calendar" data-a="draw"></i>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="fill g-stk center" data-a="up">
+              <i data-icon="people" data-a="draw"></i>
+            </div>
+          </div>
+          <div class="tile w2">
+            <div class="fill g-ana" data-a="up">
+              <b>155</b><span>Hours of work</span>
+            </div>
+          </div>
+          <div class="tile w2">
+            <div class="fill g-del" data-a="up">
+              <b>4</b><span>Deliverables</span>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="fill g-pm center" data-a="up">
+              <i data-icon="search" data-a="draw"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-01", { enter: false, fallback: 32.673 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-01"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

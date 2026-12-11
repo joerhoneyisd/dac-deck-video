@@ -1,0 +1,108 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 2 · Where discovery fits (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-02" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div class="eyebrow" data-a="up">Why discovery comes first</div>
+          <h2 data-a="up">
+            Discovery lays the foundation for the whole redesign
+          </h2>
+        </div>
+        <div class="body">
+          <div class="phases">
+            <div class="phase now">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Discovery</div>
+            </div>
+            <div class="phase">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Design</div>
+            </div>
+            <div class="phase">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Development</div>
+            </div>
+            <div class="phase">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Testing</div>
+            </div>
+            <div class="phase">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Deployment</div>
+            </div>
+            <div class="phase">
+              <div class="bar" data-a="grow"></div>
+              <div class="name" data-a="up">Closeout</div>
+            </div>
+          </div>
+          <div class="brackets">
+            <div class="now">
+              <div class="label" data-a="up">This estimate</div>
+            </div>
+            <div>
+              <div class="label" data-a="up">
+                Planned with what discovery learns, under a separate estimate
+              </div>
+            </div>
+          </div>
+          <div class="foundations">
+            <div class="label" data-a="up">
+              Discovery builds five kinds of foundation
+            </div>
+            <div class="row">
+              <div>
+                <h4 data-a="up">Strategic</h4>
+                <p data-a="up">
+                  Goals for the site and how success is measured
+                </p>
+              </div>
+              <div>
+                <h4 data-a="up">Business</h4>
+                <p data-a="up">How the Department works and what it needs</p>
+              </div>
+              <div>
+                <h4 data-a="up">Content</h4>
+                <p data-a="up">
+                  What the site holds, who owns it, what stays
+                </p>
+              </div>
+              <div>
+                <h4 data-a="up">User experience</h4>
+                <p data-a="up">Who visits, and how they find their way</p>
+              </div>
+              <div>
+                <h4 data-a="up">Technical</h4>
+                <p data-a="up">
+                  Hosting, integrations, accessibility, security
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-02", { fallback: 18.357 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-02"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>

@@ -1,0 +1,96 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Slide 8 · Analysis (ported from ../dac-deck/index.html).
+       Elements with data-a build in document order: see deck-kit.js. -->
+  <div id="root" data-composition-id="slide-08" data-width="1920" data-height="1080">
+    <div class="stage">
+      <section class="slide" data-hold>
+        <div class="head">
+          <div
+            class="weeks"
+            data-from="4"
+            data-to="7"
+            style="--c: var(--ana)"
+          ></div>
+          <div class="eyebrow" data-a="up" style="--c: var(--ana)">
+            Analysis and documentation · 60 hours
+          </div>
+          <h2 data-a="up">Then we turn what we learned into a plan</h2>
+        </div>
+        <div class="body">
+          <div class="plan">
+            <div class="ins">
+              <div class="label" data-a="up" style="padding-bottom: 12px">
+                What goes in
+              </div>
+              <div class="it" style="--c: var(--cs)">
+                <span data-a="up">Current state assessment</span>
+              </div>
+              <div class="it" style="--c: var(--inv)">
+                <span data-a="up">Content inventory</span>
+              </div>
+              <div class="it" style="--c: var(--stk)">
+                <span data-a="up">Stakeholder input</span>
+              </div>
+            </div>
+            <div class="wire" data-a="grow"></div>
+            <div class="m" style="padding: 0; margin: 0; border-radius: 6px">
+              <div class="core" data-a="up">
+                <i data-icon="chart" data-a="draw"></i>
+                <div>
+                  <div class="label">Weeks 4–7</div>
+                  <h3>Analysis</h3>
+                  <p>Findings consolidated into recommendations</p>
+                </div>
+              </div>
+            </div>
+            <div class="wire" data-a="grow"></div>
+            <div class="outs">
+              <div class="label" data-a="up" style="padding-bottom: 12px">
+                What comes out
+              </div>
+              <div class="it">
+                <span class="n" data-a="up">1</span
+                ><span data-a="up">Content strategy</span>
+              </div>
+              <div class="it">
+                <span class="n" data-a="up">2</span
+                ><span data-a="up"
+                  >Technical, accessibility and governance advice</span
+                >
+              </div>
+              <div class="it">
+                <span class="n" data-a="up">3</span
+                ><span data-a="up">Roadmap and project schedule</span>
+              </div>
+              <div class="it">
+                <span class="n" data-a="up">4</span
+                ><span data-a="up">Cost estimate for the next phases</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <span>Website redesign discovery · Arts &amp; Culture</span
+          ><span class="pg"></span>
+        </footer>
+      </section>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slides in, builds like the deck, slides out as the next slide arrives
+      DAC.scene(tl, "slide-08", { fallback: 16.607 });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["slide-08"] = tl;
+      tl.seek(0);
+    })();
+  </script>
+</template>
