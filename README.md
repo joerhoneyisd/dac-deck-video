@@ -16,11 +16,27 @@ The Arts & Culture discovery deck (`../dac-deck`) as a narrated HyperFrames vide
 3. The next slide starts 0.8 s after the narration ends.
 4. The last slide holds for 3 s.
 
-After replacing a clip, run:
+## Builds follow the narration
+
+An element marked `data-cue="phrase"` builds, along with everything inside it, as the narrator says that phrase. Elements with no cue, like the eyebrow and heading, build as the slide lands, as in the deck.
+
+`tools/retime.py` looks up each phrase in the clip's word-level transcript (`assets/Narration/*.transcript.json`) and writes the start times to `cues.js`. Two variations:
+
+- `phrase +0.5` shifts the cue by half a second.
+- `phrase@2` uses the second time the phrase is spoken.
+
+## After replacing a clip
+
+Transcribe the new clip, then re-time:
 
 ```bash
+ffmpeg -i assets/Narration/11L_DAC_Deck_6.mp3 -ar 16000 -ac 1 /tmp/6.wav
+npx hyperframes transcribe /tmp/6.wav --engine parakeet
+mv /tmp/transcript.json assets/Narration/11L_DAC_Deck_6.transcript.json
 python3 tools/retime.py
 ```
+
+Use Parakeet: Whisper returned junk on these clips. `retime.py` warns about any cue phrase the narration no longer contains.
 
 ## Fonts
 
